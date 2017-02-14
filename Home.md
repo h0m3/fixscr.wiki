@@ -1,9 +1,9 @@
-## Welcome
+### Welcome
  
 I figure that you came here to know how fixscr works? You just came to the right place.
 
-## Easy
+### Easy
 
 Fixscr is really simple and easy, i recommend to follow these topics to get your bearings. I even put in some sort of order, but feel free to browse them.
 
-## Topics
+### Topics
