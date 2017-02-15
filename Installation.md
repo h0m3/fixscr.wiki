@@ -26,4 +26,4 @@ And its ready to be configured and used.
 
 All the settings are made in a required file located at your home directory, with the name of `.fixscr`.
 
-You can get all details of how to configure fixscr in the Configuration page.
+You can get all details of how to configure fixscr in the [Configuration page](https://github.com/h0m3/fixscr/wiki/Configuration).
