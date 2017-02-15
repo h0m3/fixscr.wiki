@@ -19,7 +19,7 @@ You can get all information necessary to configure your patterns like video outp
 Example pattern:
 ```
 [myPattern]  # Pattern name
-primary = hdmi1  # Primary video output (it will be user by your Desktop Manager), if you have one one screen, just put it here.
+primary = hdmi1  # Primary video output (it will be used by your Desktop Manager), if you have one one screen, just put it here.
 screen = hdmi1, vga1  # Comma separated list of video outputs that this pattern will control. You can put only one screen here.
 status = on, on  # Status of those screens (in the same order), may be `on` or `off`.
 mode = 1920x1080, 1024x768  # Mode of the screen, normally this is the resolution, but you may check `fixscr show` to get more information about the available modes for your screen
