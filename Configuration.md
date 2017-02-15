@@ -54,7 +54,7 @@ So, you will need  a `DEFAULT` pattern with your default setttings, as you can c
 
 ### Many pattern as you want
 
-You can add many pattern as you want, you will only need the `DEFAULT` pattern and anything else, but you can increment more options.
+You can add many pattern as you want, you will only need the `DEFAULT` pattern, but you can increment more pattern if you want.
 
 ### Examples
 
