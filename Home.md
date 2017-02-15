@@ -9,3 +9,4 @@ Fixscr is really simple and easy, i recommend to follow these topics to get your
 ### Topics
 
 * [Installation] (https://github.com/h0m3/fixscr/wiki/Installation)
+* [Configuration] (https://github.com/h0m3/fixscr/wiki/Configuration)
