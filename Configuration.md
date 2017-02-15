@@ -50,7 +50,7 @@ I've only set one brightness and one refresh for three screens, that means that 
 
 The `DEFAULT` pattern is the only one required to fixscr to work, this pattern determine the default behavior when you call `fixscr` without options. This was actually the primary reason for why i wrote fixscr, be able with a simple, single command fix my screen setup when exiting apps that keep messing everything up.
 
-So, you will need  a `DEFAULT` pattern with your default setttings, as you can call those by just typing `fixscr`.
+So, you will need  a `DEFAULT` pattern with your default setttings, as you can call this by just typing `fixscr`.
 
 ### Many pattern as you want
 
