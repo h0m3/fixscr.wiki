@@ -10,7 +10,7 @@ Patterns are configuration settings for all you screen that you can apply at any
 
 Instead of manually change all settings of any of your video screens, you define a pattern (or a setup if you preffer) and execute it anytime you want. So you can have one for reading, one for playing movies and tv shows, one for gaming and so on (as much as you want).
 
-Every pattern is a separate setup for any of your screens. Settings like resolution, frame rate, brightness, location, can be set in every pattern.
+Every pattern is a separate setup for any or all of your screens. Settings like resolution, frame rate, brightness, location, can be set in every pattern.
 
 Once you set your pattern, you can switch to it by just typing `fixscr pattern-name` inside any terminal emulator.
 
