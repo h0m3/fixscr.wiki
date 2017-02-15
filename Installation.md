@@ -12,7 +12,7 @@ Also, you need some core Python libraries, normally those libraries came with de
 * configparser
 * time
 
-Xorg and the xorg utility `xrandr` are necessary. This util is for any unix system (including Linux and BSDs wich use Xorg). I dont pretend to support Wayland, OS X, Windows, or any other system simply because i dont use them. But i will add anyone who wants to add a different implementation for any other system or graphics manager and its nice coded (or even sugestion as issues).
+Xorg and the xorg utility `xrandr` are necessary. This util is for any unix system (including Linux and BSDs) wich use Xorg. I dont pretend to support Wayland, OS X, Windows, or any other system simply because i dont use them. But i will add anyone who wants to add a different implementation for any other system or graphics manager and its nice coded (or even sugestion as issues).
 
 ### Installation
 
