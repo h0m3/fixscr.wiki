@@ -16,7 +16,7 @@ Xorg and the xorg utility `xrandr` are necessary. This util is for any unix syst
 
 ### Installation
 
-~~The install process is really hard~~, you need to copy the `fixscr` file to any of your executables path (i recoomend `/usr/local/bin` since its default for non-official packages on POSIX).
+~~The install process is really hard~~, you need to copy the `fixscr` file to any of your executables path (i recommend `/usr/local/bin` since its default for non-official packages on POSIX).
 
 Then add execution permission (Example: `chmod +x /usr/local/bin/fixscr`).
 
